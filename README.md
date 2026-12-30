@@ -4,7 +4,7 @@ Source for the employee manual of The Healing Haven (Helen DeLovely LCSW PLLC), 
 
 **Status:** v1.1, September 3, 2026. **Ready for attorney review.** Not yet adopted. Twelve of fourteen open items are resolved; the two that remain (DOPL supervisor approval, new suite details) are facts waiting on outside parties, not policy gaps. Takes effect when Helen adopts it after the attorney pass.
 
-Maintained by the practice manager (Sonja Scriven). This README is for whoever maintains or deploys it; it is not employee-facing.
+Maintained by the practice manager (role not yet assigned). This README is for whoever maintains or deploys it; it is not employee-facing.
 
 ## Layout
 
